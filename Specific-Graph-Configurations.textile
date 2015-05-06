@@ -157,8 +157,6 @@ As of Rexster 2.5.0, OrientDB is no longer packaged with Rexster and must be ins
 
 The @<graph-location>@ element is the URI to the OrientDB database Rexster is expected to connect to.  The @<properties>@ element requires two elements @<username>@ and @<password>@ to access the OrientDB graph instance.  
 
-TinkerPop does not officially support remote connections to OrientDB.
-
 h2. RexsterGraph
 
 A "RexsterGraph":https://github.com/tinkerpop/blueprints/wiki/Rexster-Implementation graph would be configured as follows:
