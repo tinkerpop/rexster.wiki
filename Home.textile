@@ -2,7 +2,7 @@
 
 <a href="http://tinkerpop.com">[[https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/not-tinkerpop3-gremlin.png|height=200px|align=right|float]]</a> 
 
-*IMPORTANT* - TinkerPop is now a part of the Apache Software Foundation and "TinkerPop 3.x":http://tinkerpop.incubator.apache.org/ is the latest incarnation of The TinkerPop.  This project is TinkerPop 2.x and is in maintenance mode.  
+*IMPORTANT* - TinkerPop is now a part of the Apache Software Foundation and "TinkerPop 3.x":http://tinkerpop.incubator.apache.org/ is the latest incarnation of The TinkerPop.  This project is TinkerPop 2.x and is no longer active.  
 
 Rexster is a graph server that exposes any "Blueprints":http://blueprints.tinkerpop.com graph through  "REST":http://en.wikipedia.org/wiki/Representational_State_Transfer and a binary protocol called [[RexPro]]. The "HTTP":http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol "web service":http://en.wikipedia.org/wiki/Web_service provides standard low-level GET, POST, PUT, and DELETE methods, a flexible [[extensions]] model which allows plug-in like development for external services (such as adhoc graph queries through "Gremlin":http://gremlin.tinkerpop.com), server-side "stored procedures" written in Gremlin, and a browser-based interface called [[The Dog House]]. [[Rexster Console]] makes it possible to do remote script evaluation against configured graphs inside of a Rexster Server.[1]
 
